@@ -77,7 +77,6 @@ belongs_to :user
 Edit `app/models/user.rb`:
 
 ```ruby
-has_many :posts, dependent: :destroy
 ```
 
 **Think about it:** `belongs_to` means a Post cannot exist without a User — the relationship lives in the database (foreign key).
